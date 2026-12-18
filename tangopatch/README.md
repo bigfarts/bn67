@@ -157,10 +157,12 @@ peer.
 
 The 30 MB, Obstacle-element Standard chip uses code * and places a 500-HP Rook
 on the block in front of the user after a dimming cut-in and its native summon
-cue. It blocks non-Break attacks without losing HP. Break attacks deal normal
-damage and must deplete all 500 HP; they do not delete it automatically. Both
-versions use Rook's original BN3 chip art, palette, and tower-shaped battle
-sprite. Dust Cross can suck it in and fire that same sprite as ammo.
+cue. It blocks non-Break hits without losing HP. Wind passes through Rook
+just as it does through Fanfare. A direct hit from AirShot, WindRack, or Tengu
+Racket pushes Rook one panel. Break attacks deal normal damage and must
+deplete all 500 HP. Both versions use Rook's original BN3 chip art, palette,
+and tower-shaped battle sprite. Dust Cross can suck it in and fire that same
+sprite as ammo.
 
 #### Folder Back
 

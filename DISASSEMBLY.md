@@ -546,12 +546,13 @@ before BN6's native helper applies each of the final 180 frames' blink states;
 this prevents the first hidden blink frame from persisting until deletion.
 Red/green state changes pause while time is stopped.
 RockCube contributes the neutral support-object panel flag `0x00800000`
-through collision type `14`. Rook and SignalRed contribute the owner-specific
-support flags `0x01000000/0x02000000` through collision type `19`, allowing
-their owner's attacks to pass through. WindRack and Tengu's shared traveling
-wind check is extended from only `0x00800000` to the neutral bit plus the
-opposing side's support-object bit, so Rook stops hostile wind without stopping
-friendly attacks. Placement uses the
+through collision type `14`. Rook and SignalRed use Fanfare's collision pair
+`19/20`, which sets the owner-specific support flag `0x01000000` or
+`0x02000000` and lets the owner's attacks pass through. The native wind check
+at `0x080CEC88` Gregar / `0x080CD418` Falzar tests only the neutral bit, so
+WindRack, Tengu Racket and Tengu B+Left gusts pass through all three. The
+direct racket strike uses a separate hit with modifier `0x49` and still
+pushes Rook one panel. Placement uses the
 native panel-parameter check to require a solid panel and reject all three
 support-object flags. An invalid panel uses the materialization-failure cue;
 support-object occupancy uses the same damage explosion as RockCube contact.

@@ -258,15 +258,14 @@ inaccessible BugRSword-slot art.
 Replaces Attack+10 with BN3 Rook while leaving AntiSword unchanged. Rook is a
 30 MB Obstacle-element StandardChip in `*` code only. It places Rook on the
 block in front of the user with 500 HP after a dimming cut-in and its native
-summon cue. Non-Break attacks are stopped without reducing that HP. AirShot,
-WindRack, and Tengu Racket are the push exceptions: their damage is still
-blocked, but they move Rook one panel away from the attacker at AirShot's
-native 10-pixel-per-frame knockback speed. An invalid panel, Navi, virus, or
-blocking object prevents the move. An invalid panel leaves Rook in place, but
-a Navi, virus, or blocking object behind it destroys Rook immediately without
-dealing collision damage. Rook stops Tengu Racket's traveling gust and Tengu's
-B+Left wind from passing through its panel; B+Left does not move Rook. Its
-owner's attacks still pass through it.
+summon cue. As with Fanfare, wind and the owner's attacks pass through Rook.
+Gusts from WindRack, Tengu Racket, and Tengu's B+Left leave Rook in place.
+
+Rook blocks non-Break hits without losing HP. A direct hit from AirShot,
+WindRack, or Tengu Racket pushes it one panel away from the attacker at
+AirShot's native speed of 10 pixels per frame. An invalid panel leaves Rook
+in place. A Navi, virus, or blocking object behind it destroys Rook immediately
+without taking collision damage.
 Break attacks deal their normal damage, so they must deplete the full 500 HP
 rather than deleting Rook in one hit. Like BN3's original, Rook lasts 1,800
 active frames and blinks during its final 180 before expiring. Both versions
